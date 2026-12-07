@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700;800;900&display=swap');
+
+/* Variáveis */
+
+:root{
+
+    /* Cores */
+    --color-primary:#d4d4d4;
+    --bg-color-header-table: #000000;
+    --bg-color-body-table: #8c9194;
+    --color-text-header:#0a0a0a;
+    --color-text-body-table:black;
+    --color-text-header-table:#ffffff;
+    --color-bg:#d4d4d4;
+
+    /* Tamanho das fontes */
+    --fs-sm: 1.4rem;     
+    --fs-base: 1.6rem;   
+    --fs-md: 2.0rem;     
+    --fs-lg: 2.8rem;  
+    
+    /* Fonte padrão */
+    
+    --ff-padrao: 'Poppins', sans-serif;
+
+    
+
+}

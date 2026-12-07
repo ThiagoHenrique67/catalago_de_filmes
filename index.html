@@ -3,11 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de filmes com cartazes, trailers oficiais, elenco principal, sinopses, datas de lançamento, período em cartaz e narração em áudio.">
     <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="./src/CSS/global.css">
 </head>
 
 <body>
-    
+    <header class="cabecalho">
+        <h1 class="cabecalho__titulo">Catálogo de Filmes</h1>
+        <hr class="cabecalho__divisor">
+        <p class="cabecalho__descricao">Confira os destaques do cinema, trailers oficiais, sinopses narradas e os próximos lançamentos.</p>
+    </header>
+
+    <main class="principal">
+        <section class="catalogo" aria-label="Seção principal do catálogo de filmes">
+            <table class="catalogo__tabela" aria-label="Tabela com cartaz, trailer, atores, sinopse, datas e transcrição em áudio dos filmes">
+                <caption class="catalogo__legenda">Filmes em <mark>Destaque</mark></caption>
+                <thead class="catalogo__cabecalho-tabela">
+                    <tr>
+                        <th scope="col">CARTAZ</th>
+                        <th scope="col">TRAILER</th>
+                        <th scope="col">ATORES</th>
+                        <th scope="col">SINOPSE</th>
+                        <th scope="col">DATA DE LANÇAMENTO</th>
+                        <th scope="col">TEMPO EM CARTAZ</th>
+                        <th scope="col">TRANSCRIÇÃO</th>
+                    </tr>
+                </thead>
+                <tbody class="catalogo__corpo-tabela">
+                    <tr>
+                        <td>
+                            <img src="./src/img/The_batman.webp" 
+                                 alt="Cartaz do Filme: The Batman" 
+                                 width="200" 
+                                 class="catalogo__cartaz">
+                        </td>
+                        <td>
+                            <iframe width="420" height="255"
+                                    src="https://www.youtube.com/embed/rsQEor4y2hg?si=iyr0vs7SNabJbeDX"
+                                    title="Trailer oficial do filme The Batman"
+                                    aria-label="Vídeo do trailer oficial do filme The Batman"
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" 
+                                    allowfullscreen 
+                                    class="catalogo__trailer"></iframe>
+                        </td>
+                        <td>
+                            <ul class="catalogo__lista-atores">
+                                <li>Robert Pattinson</li>
+                                <li>Zoë Kravitz</li>
+                                <li>Paul Dano</li>
+                                <li>Jeffrey Wright</li>
+                                <li>Colin Farrell</li>
+                                <li>John Turturro</li>
+                                <li>Andy Serkis</li>
+                            </ul>
+                        </td>
+                        <td>Em seu segundo ano de combate ao crime, Batman descobre corrupção em Gotham City que se conecta à sua própria família enquanto enfrenta um serial killer conhecido como Charada.</td>
+                        <td>03/03/2022</td>
+                        <td>17/04/2022</td>
+                        <td>
+                            <audio controls class="catalogo__audio" aria-label="Narração em áudio da sinopse de The Batman">
+                                <source src="./src/audio/batmanaudio.mp3" type="audio/mp3">
+                            </audio>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="./src/img/homem_araranha_lancamento.webp"
+                                 alt="Cartaz do Filme: Homem-Aranha: Além do Aranhaverso" 
+                                 width="200" 
+                                 class="catalogo__cartaz">
+                        </td>
+                        <td>
+                            <iframe width="420" height="255"
+                                    src="https://www.youtube.com/embed/pDFKv81BxFU?si=fpR3MiAidVDjWHR4" 
+                                    title="Trailer oficial do filme Homem-Aranha: Além do Aranhaverso"
+                                    aria-label="Vídeo do trailer oficial do filme Homem-Aranha: Além do Aranhaverso"
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" 
+                                    allowfullscreen 
+                                    class="catalogo__trailer"></iframe>
+                        </td>
+                        <td>
+                            <ul class="catalogo__lista-atores">
+                                <li>Shameik Moore</li>
+                                <li>Hailee Steinfeld</li>
+                                <li>Jharrel Jerome</li>
+                                <li>Oscar Isaac</li>
+                                <li>Jason Schwartzman</li>
+                                <li>Jake Johnson</li>
+                                <li>Brian Tyree Henry</li>
+                                <li>Luna Lauren Vélez</li>
+                                <li>Issa Rae</li>
+                                <li>Daniel Kaluuya</li>
+                                <li>Karan Soni</li>
+                            </ul>
+                        </td>
+                        <td>Perseguido pela Sociedade Aranha de Miguel O'Hara e traído por seus amigos, Miles se vê nos cantos mais sombrios do Aranhaverso, em busca de um caminho de volta para casa. Sabendo que sua família não apenas foi desestruturada, mas também colocada em perigo por causa de sua missão, Miles precisa correr contra o tempo e viajar pelos lugares mais selvagens do espaço e do tempo para lutar por tudo aquilo que mais ama e reunir novamente as pessoas que são mais importantes para ele.</td>
+                        <td>17/06/2027</td>
+                        <td>Ainda não existe uma duração oficial em cartaz definida</td>
+                        <td>
+                            <audio controls class="catalogo__audio" aria-label="Narração em áudio da sinopse de Homem-Aranha: Além do Aranhaverso">
+                                <source src="./src/audio/araranhaaudio.mp3" type="audio/mp3">
+                            </audio>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="./src/img/cara_de_barro_cartaz.webp"
+                                 alt="Cartaz do Filme: Cara-de-Barro" 
+                                 width="200" 
+                                 class="catalogo__cartaz">
+                        </td>
+                        <td>
+                            <iframe width="420" height="255"
+                                    src="https://www.youtube.com/embed/0UNpg8OZueI?si=xyIbBBuqtFa8UJ7N" 
+                                    title="Trailer oficial do filme Cara-de-Barro"
+                                    aria-label="Vídeo do trailer oficial do filme Cara-de-Barro"
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" 
+                                    allowfullscreen 
+                                    class="catalogo__trailer"></iframe>
+                        </td>
+                        <td>
+                            <ul class="catalogo__lista-atores">
+                                <li>Tom Rhys Harries</li>
+                                <li>Naomi Ackie</li>
+                                <li>Eddie Marsan</li>
+                                <li>Max Minghella</li>
+                                <li>David Dencik</li>
+                                <li>Francesca Corney</li>
+                                <li>Ruby Sear</li>
+                                <li>Wil Coban</li>
+                            </ul>
+                        </td>
+                        <td>A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, explorando a perda da identidade e da humanidade, o amor corrosivo e o lado sombrio da ambição científica.</td>
+                        <td>22/10/2026</td>
+                        <td>07/12/2026</td>  
+                        <td>
+                            <audio controls class="catalogo__audio" aria-label="Narração em áudio da sinopse de Cara-de-Barro">
+                                <source src="./src/audio/barroaudio.mp3" type="audio/mp3">
+                            </audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr class="principal__divisor">
+
+        <section class="catalogo catalogo--lancamento" aria-label="Seção do último lançamento cinematográfico">
+            <table class="catalogo__tabela catalogo__tabela--lancamento" aria-label="Tabela com detalhes do filme de último lançamento">
+                <caption class="catalogo__legenda"><mark>Proximo Lançamento!!! </mark></caption>
+                <thead class="catalogo__cabecalho-tabela">
+                    <tr>
+                        <th scope="col">CARTAZ</th>
+                        <th scope="col">TRAILER</th>
+                        <th scope="col">ATORES</th>
+                        <th scope="col">SINOPSE</th>
+                        <th scope="col">DATA DE LANÇAMENTO</th>
+                        <th scope="col">TEMPO EM CARTAZ</th>
+                        <th scope="col">TRANSCRIÇÃO</th>
+                    </tr>
+                </thead>
+                <tbody class="catalogo__corpo-tabela">
+                    <tr>
+                        <td>
+                            <div class="catalogo__cartaz-container">
+                                <img src="./src/img/vingadores_doutor_destino.webp" 
+                                    alt="Cartaz do Filme de Lançamento" 
+                                    width="200" 
+                                    class="catalogo__cartaz">
+
+                                 <img src="./src/img/unnamed.webp" 
+                                    alt="Cartaz alternativo do Filme de Lançamento" 
+                                    width="200" 
+                                    class="catalogo__cartaz catalogo__cartaz--hover">
+
+                            </div>
+                        </td>
+                        <td>
+                            <iframe width="420" height="255"
+                                    src="https://www.youtube.com/embed/OCvR-nay2K0?si=DMawJLSF2SydiIRG" 
+                                    title="YouTube video player" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </td>
+                        <td>
+                            <ul class="catalogo__lista-atores">
+                                <li>Chris Evans</li>
+                                <li>Chris Hemsworth</li>
+                                <li>Anthony Mackie</li>
+                                <li>Sebastian Stan</li>
+                                <li>Paul Rudd</li>
+                                <li>Simu Liu</li>
+                                <li>Letitia Wright</li>
+                                <li>Winston Duke</li>
+                                <li>Tom Hiddleston</li>
+                            </ul>
+                        </td>
+                        <td>Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.</td>
+                        <td>16/12/2026</td>
+                        <td>Ainda não existe uma duração oficial em cartaz definida</td>
+                        <td>
+                            <audio controls class="catalogo__audio" aria-label="Narração em áudio da sinopse do filme de lançamento">
+                                <source src="./src/audio/doutoraudio.mp3" type="audio/mp3">
+                            </audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
 </body>
 </html>

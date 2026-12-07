@@ -1,0 +1,145 @@
+@import url(./design-system.css);
+@import url(./reset.css);
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg);
+}
+
+.cabecalho{
+    padding: 20px;
+    background: var(--color-primary);
+    color: var(--color-text-header);
+    border-radius: 50px;
+    margin: 40px;
+    width: 500px;
+    max-width: 90%;
+}
+
+.cabecalho__titulo,
+.cabecalho__descricao{
+    text-align: center;
+}
+
+.cabecalho__titulo{
+    font-size: var(--fs-lg);
+    margin-bottom: 5px;
+}
+
+.cabecalho__descricao{
+    font-size: var(--fs-base);
+    margin-top: 5px;
+}
+
+.principal{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.principal__divisor{
+    width: 80%;
+    margin: 20px 0;
+}
+
+.catalogo{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.catalogo__tabela{
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.catalogo__legenda{
+    padding: 20px;
+    color: var(--color-text-body-table);
+    font-size: var(--fs-lg);
+    font-weight: bold;
+}
+
+.catalogo__tabela th,
+.catalogo__tabela td{
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.catalogo__cabecalho-tabela th{
+    background-color: var(--bg-color-header-table);
+    color: var(--color-text-header-table);
+    font-size: var(--fs-base);
+}
+
+.catalogo__corpo-tabela td{
+    background-color: var(--bg-color-body-table);
+    color: var(--color-text-body-table);
+}
+
+.catalogo__lista-atores{
+    list-style: none;
+    padding: 0;
+}
+
+.catalogo__cartaz{
+    border-radius: 20px;
+    height: auto;
+}
+
+.catalogo__trailer{
+    border-radius: 20px;
+}
+
+.catalogo__audio{
+    max-width: 250px;
+}
+
+
+.catalogo--lancamento{
+    margin-bottom: 40px;
+}
+
+mark{
+    border-radius: 10px;
+    color: aliceblue;
+    background: rgb(184, 6, 6);
+    padding: 8px;
+}
+
+/* Contêiner com o tamanho exato do cartaz */
+.catalogo__cartaz-container {
+    position: relative;
+    width: 200px;
+    height: 300px; /* Ajuste para a altura padrão dos seus cartazes */
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Faz as duas imagens ocuparem exatamente o mesmo espaço */
+.catalogo__cartaz-container .catalogo__cartaz {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+/* Deixa a segunda imagem invisível inicialmente */
+.catalogo__cartaz--hover {
+    opacity: 0;
+}
+
+/* Revela a segunda imagem ao passar o mouse */
+.catalogo__cartaz-container:hover .catalogo__cartaz--hover {
+    opacity: 1;
+}
