@@ -114,16 +114,16 @@ mark{
     padding: 8px;
 }
 
-/* Contêiner com o tamanho exato do cartaz */
+/* animação do cartaz */
 .catalogo__cartaz-container {
     position: relative;
     width: 200px;
-    height: 300px; /* Ajuste para a altura padrão dos seus cartazes */
+    height: 300px; 
     overflow: hidden;
     cursor: pointer;
 }
 
-/* Faz as duas imagens ocuparem exatamente o mesmo espaço */
+
 .catalogo__cartaz-container .catalogo__cartaz {
     position: absolute;
     top: 0;
@@ -134,7 +134,7 @@ mark{
     transition: opacity 0.4s ease;
 }
 
-/* Deixa a segunda imagem invisível inicialmente */
+
 .catalogo__cartaz--hover {
     opacity: 0;
 }
