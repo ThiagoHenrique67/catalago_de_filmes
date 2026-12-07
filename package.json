@@ -1,0 +1,32 @@
+{
+  "name": "catalago_de_filmes",
+  "version": "1.0.0",
+  "description": "Projeto com um catálogo de filmes em destaques ou lançamentos, utilizado tabelas com HTML semâmtico",
+  "keywords": [
+    "tabelas",
+    "html",
+    "css",
+    "html-semântico",
+    "acessibilidade",
+    "filmes",
+    "catalogos"
+  ],
+  "homepage": "https://github.com/ThiagoHenrique67/catalago_de_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/ThiagoHenrique67/catalago_de_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThiagoHenrique67/catalago_de_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Thiago Henrique",
+  "type": "commonjs",
+  "main": "index.html",
+  "directories": {
+    "doc": "doc"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
